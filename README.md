@@ -166,7 +166,7 @@ The Notebook for the "Model Building" can be accessed below:
 
 ## 📧 Contact Information <a name = "contact-information"></a>
 
-- Email: [sean_dhanasar@msn.com](mailto:sean_dhanasar@msn.com)
-- LinkedIn: [Sean Dhanasar](https://www.linkedin.com/in/sdhanasar)
+- Email: [srishty0208@gmail.com](mailto:srishty0208@gmail.com)
+- LinkedIn: [Srishty_Kumari](https://www.linkedin.com/in/srishty-kumari-14b56b272/)
 
 
